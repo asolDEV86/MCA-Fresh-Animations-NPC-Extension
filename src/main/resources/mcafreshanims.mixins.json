@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mcafreshanims.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "VillagerPlayerModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
